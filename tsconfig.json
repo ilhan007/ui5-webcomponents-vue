@@ -1,0 +1,25 @@
+{
+    "compilerOptions": {
+      "target": "ES2020",
+      "module": "ESNext",
+      "lib": ["ES2020", "DOM", "DOM.Iterable"],
+      "moduleResolution": "bundler",
+      "resolveJsonModule": true,
+      "declaration": true,
+      "declarationMap": true,
+      "outDir": "./dist",
+      "strict": true,
+      "esModuleInterop": true,
+      "skipLibCheck": true,
+      "allowSyntheticDefaultImports": true
+    },
+    "include": [
+      "lib/**/*",
+      "scripts/**/*"
+    ],
+    "exclude": [
+      "node_modules",
+      "dist",
+      "playground"
+    ]
+  }
